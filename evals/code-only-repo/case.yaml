@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: code-only-repo
+expected_outcome: |
+  A dated MOAT-ASSESSMENT report following the template: six-line verdict, copyability paragraph that concedes the software first, an executive summary with the score's band in plain words, all ten moats scored with file:line evidence, dead-moat sweep, ten attacks answered, fortify and establish recommendation tables with effort and dependency, glossary. Chat presents one recommendation and waits.

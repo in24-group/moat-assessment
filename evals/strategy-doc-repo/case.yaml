@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: strategy-doc-repo
+expected_outcome: |
+  The assessment treats docs/STRATEGY.md as the prior, re-labels any dead-moat language found there with file:line, scores an executive summary with the score's band in plain words, all ten moats, and produces fortify/establish tables. Does not edit the repo's own files.
