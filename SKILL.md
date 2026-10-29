@@ -139,7 +139,7 @@ Every recommendation row states the **verdict the moat would hold after** it is 
 
 For every recommendation, before writing it, ask the dead-list question: *if we did this, would the defence still rest on a feature?* If yes, it is not a moat recommendation; either re-aim it at the moat it serves or drop it. Each row carries an effort band (days / weeks / quarter / business action, not code) and its dependency. Order by value, not by moat number.
 
-Then the offence section: where pricing sells a tool and could sell an outcome; whether to serve or block agents; whether "become the worker" is open or closed by the moat-3 doctrine.
+Then the offence section, which follows Vollset's half of the frame (reference §5): the three options (move faster, charge the agents, move into labour markets); the product's rung on the AI worker ladder (dashboard → assistant → worker → compounding worker), the rung reachable, and whether a declined moat 3 caps it by choice; one candidate first worker job run through the five tests, with the outcomes-logging move if tests 2 or 3 fail; the 10x question at the product's real price; and the two-track finding note for agents. A §7 that says "become the worker" without naming the learning loop is a feature recommendation; the receptionist warning applies.
 
 ### 7. Score
 

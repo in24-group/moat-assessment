@@ -65,7 +65,7 @@ Use this structure exactly. Section numbers stay fixed so that successive assess
 
 ## 7 · Offence — sell the outcome
 
-[Two to five lines: where the pricing or packaging sells a tool and could sell an outcome; whether to serve or block agents; whether "become the worker" is open or closed by moat 3's doctrine.]
+[Vollset's half of the frame, five short parts. **Ladder:** the product's rung today (dashboard / assistant / worker / compounding worker), the rung reachable, and whether a declined moat 3 caps it by choice, with what the doctrine costs. **First worker job:** one candidate (the product can act or nearly can; the outcome shows in its own data; no platform it sits on sees it), with the five tests marked pass / fail / needs building, and the outcomes-logging move if tests 2 or 3 fail. **10x question:** at the real price, what would the same customer happily pay ten times for; the answer is usually an outcome. **Agents:** serve or block; whether agents can find and reach the product (MCP server, API, agent-readable pages) and whether that is charged; the two-track finding note. **Pricing:** where the packaging sells a tool and could sell an outcome, and any collision with a promise already made, left as a founder decision. The receptionist warning applies: a labour move without the learning loop is a feature.]
 
 ## 8 · Single points and sequencing
 
@@ -77,7 +77,7 @@ Use this structure exactly. Section numbers stay fixed so that successive assess
 
 ## 10 · Moat score
 
-[Paste the output of `scripts/moat-score.py` here unedited: the per-moat table, the summary line, the **Reading** line (band now, band at potential, the ceiling note, and the reminder that no score means uncopyable), and the JSON line in a fenced block. Then two or three sentences: which recommendations carry most of the gap between now and potential; what part of the ceiling no recommendation reaches and why (usually moat 6 as a destination moat, or a moat that waits on an external answer); and the one thing that would move the score most. Scale: HELD 3 · HELD in design 2 · PARTIAL 1 · ABSENT 0 · DECLINED 0; equal weights; ceiling = 30 − 3 × declined. The score tracks one product over time; it is not a comparison between products and not an investor figure.]
+[Paste the output of `scripts/moat-score.py` here unedited: the per-moat table, the summary line, the **Reading** line (band now, band at potential, the ceiling note, and the reminder that no score means uncopyable), and the JSON line in a fenced block. Then two or three sentences: which recommendations carry most of the gap between now and potential; what part of the ceiling no recommendation reaches and why (usually moat 6 as a destination moat, or a moat that waits on an external answer); and the one thing that would move the score most. Scale: HELD 3 · HELD in design 2 · PARTIAL 1 · ABSENT 0 · DECLINED 0; equal weights; ceiling = 30 − 3 × declined. The score tracks one product over time; it is not a comparison between products and not an investor figure. Then one sentence through the buyer's eye: which of the five things acquirers price (hardware coupling, two-sided network, communication graph, closed-loop data, operational embed and switching costs) a buyer would see in this product, including any the founder's frame tells them not to rely on.]
 
 ```json
 {"label": "...", "score": 0, "potential": 0, "ceiling": 30, "prior": null, "declined": [], "moats": {...}}

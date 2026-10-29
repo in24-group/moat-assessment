@@ -75,3 +75,15 @@ For a reader who has not met the frame. Each moat has three lines: what it means
 **Single point.** The one external fact (a legal answer, a first signed partner, a certification) that several moats route through. Naming it is usually the most useful sentence in the report.
 
 **Outside-in.** An assessment made from a public website rather than a repo. A marketing claim is a claim, not evidence, unless it can be checked.
+
+**Three options (offence).** Vollset's: move faster with AI (table stakes), charge the agents (make the product reachable by AI agents and price that), move into labour markets (sell the outcome instead of the tool, because salaries dwarf software budgets).
+
+**AI worker ladder.** Four rungs: dashboard (shows data, a human chases) · assistant (drafts, a human sends) · worker (acts without per-action approval; reaches the labour budget) · compounding worker (outcomes improve the next action across customers; the durable advantage). A product that declines to act sits at rung 2 by choice.
+
+**Five tests.** For a compounding worker: takes the action · sees the outcome · changes what it does next · improves results for other customers · keeps the learning with you. The last three are moat 7's gates from the worker's side.
+
+**10x question.** At the product's real price, what would the same customer happily pay ten times as much for? The answer is almost always an outcome.
+
+**The receptionist warning.** "I make an AI receptionist, then the next day there's a gazillion AI receptionists." A move into labour without a learning loop is copyable in a release.
+
+**Buyer's eye.** The five things acquirers price in diligence: hardware–software coupling, two-sided network effects, a communication graph inside the product, proprietary data with a closed loop, operational embed and switching costs. Four map onto moats 6, 2 and 7; the fifth is the switching cost this frame refuses to count. Reports name which a buyer would see so the owner is not surprised.

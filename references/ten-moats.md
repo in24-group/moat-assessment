@@ -111,7 +111,9 @@ Each entry gives: what the moat is; what counts as evidence in a repo (code, sch
 
 **Establish.** Draw the line between aggregate and private first. "Everything except private data" is a usable rule. Then pick the one dataset that compounds (a catalogue of vendors, a library of patterns) and start accumulating it on day one, because it cannot be back-filled.
 
-**Trap.** Sensitive inference (health, capability, age) from behaviour is a legal and ethical exposure, not a moat. State the guardrails as part of the moat, not as an afterthought.
+**Walling's three gates, all required.** (1) Every customer makes the product better for every other customer, not in silos. (2) Customers can take their data out but not what you learned from it. (3) You keep learning, on a real-world clock, from real events; synthetic data does not count, and "you keep learning, or it stops mattering." A dataset that passes only one gate is an asset, not this moat. Vollset's five tests for a compounding worker (see §5) are the operational version of the same gates: takes the action, sees the outcome, changes what it does next, improves results for other customers, keeps the learning with you.
+
+**Trap.** Sensitive inference (health, capability, age) from behaviour is a legal and ethical exposure, not a moat. State the guardrails as part of the moat, not as an afterthought. Rob and Einar call this the moat they are most confident stays ahead of improving models, and also usually the weakest in a young product; both are true, which is why the recommendation is nearly always "start the dataset now".
 
 ### Moat 8 — It's hard to keep running
 
@@ -166,6 +168,7 @@ Never written as a moat, in any report produced under this frame:
 - UX familiarity
 - first-mover, whitespace, "nobody has built this", "unoccupied" — a **head start**, not a moat
 - "differentiated", "unique", "secret sauce", "killer feature" — posture or product language, not a moat
+- owned traffic and SEO — **weakened, not dead** (Walling rates it 50/50): agents now find things by a different route than humans, so a ranking is a channel to keep, not a defence to claim
 
 When a repo's own documents use these words as defences, the report re-labels each one: say which real moat (if any) the claim actually belongs to, or say it is a head start.
 
@@ -193,13 +196,35 @@ Every report answers all ten in one sentence each. An attack with no honest answ
 
 ## 5. Offence
 
-Walling and Vollset's offensive moves, for the recommendations section:
+The offence half of the frame is Einar Vollset's (MicroConf Europe 2026, *How to Unfuck Your SaaS*; SFTROU 836 and 855). The defence tells the owner what is real; the offence tells them where the business can go. Every report's §7 covers the five items below.
 
-- **Sell the outcome, not the tool.** Price the result the customer wants, with the software inside it. Vollset: "Don't sell the tool, sell the outcome." A tool priced at $75 against an outcome worth $750 is the gap to close.
-- **Serve agents.** Either block AI agents or offer them an integration (an MCP server, an API) and charge for it. Consider agentic SEO.
-- **Become the worker.** Stop selling the tool and start doing the work, where the domain permits (watch moat 3's doctrine).
-- **Build the learning loop** (moat 7) and back it with brand credibility.
-- Keep shipping; AI makes building faster for everyone, so this is table stakes, not a moat.
+**Vollset's three options.**
+  (1) **Move faster with AI.** Table stakes; everyone has it, so it is not a moat and the report does not count it as one.
+  (2) **Charge the agents.** Make the product easy for AI agents to reach (an MCP server, a public API, agent-readable pages) and work out how to charge them. Vollset is open about not knowing how many businesses this fits. There are now two parallel tracks for being found, *how humans find things and how agents find things*, and a product can be strong on one and absent on the other.
+  (3) **Move into labour markets.** Businesses spend far more on salaries than on software, and SaaS has always competed with manual work. "Somebody is going to go to your customer and sell the outcome without the employee having to do the clicking." Vollset calls this the biggest opportunity for most founders, and an existing product has an edge an AI-native startup lacks: customers, industry knowledge and trust.
+
+**The AI worker ladder.** Place the product on it, say which rung is reachable, and say whether a declined moat 3 caps it by choice:
+  (1) **SaaS dashboard**: shows data; a person does the chasing.
+  (2) **AI assistant**: drafts the output; a person decides and sends. Most chat and insights features are here, not on rung 3.
+  (3) **AI worker**: takes the action itself, choosing whom to contact, sending, following up, with no human approving each step. "Stage 3 reaches the labour budget."
+  (4) **Compounding AI worker**: outcomes improve the next action across customers. "Stage 4 creates the durable advantage." Rung 3 without the loop does not qualify.
+A product whose doctrine is never to act (moat 3 DECLINED) sits at rung 2 by choice; the report says so and names what the doctrine costs (the labour budget), so the owner is choosing with the price visible. Automation whose output nobody receives or acts on is not a worker.
+
+**The five tests for a compounding worker.** Pick one candidate first job (the product can take the action or nearly can, the outcome shows in the product's own data, and no platform it sits on sees that outcome), then mark each test pass, fail or needs building:
+  (1) does the product take the action?
+  (2) can it see what happened afterwards?
+  (3) does the outcome change what it does next?
+  (4) can the lesson improve results for other customers?
+  (5) does the accumulated learning stay with you? ("That's the crucial part.")
+Tests 3 to 5 are moat 7's three gates seen from the worker's side, so a passing worker moves moat 7's verdict. If tests 2 or 3 fail today, the cheap move is to start logging outcomes now so the data exists before the worker ships.
+
+**The warning.** "I make an AI receptionist, then the next day there's a gazillion AI receptionists." Moving into labour alone is copyable in a release; only the learning loop (rung 4, moat 7) defends it. A §7 that recommends becoming the worker without naming the loop is a feature recommendation and fails the dead-list question.
+
+**The 10x question** (Field Guide). At the product's real price: "I'm charging $75 a month; what would I have to do for the same customer to happily pay $750?" Use the most common tier. The answer is almost always an outcome, which is the offence version of "sell the outcome, not the tool".
+
+**Sell the outcome, not the tool.** Price the result the customer wants with the software inside it; the Conversation-Guarantee shape (money back if the outcome does not arrive) is this move applied to a consumer product, and a per-outcome or flat outcome fee is its B2B form. Where outcome pricing collides with a promise the product has already made ("never a per-transaction fee"), say so as a founder decision rather than resolving it in the report.
+
+**Keep shipping** is not on this list as a moat: AI makes building faster for everyone.
 
 ---
 
@@ -236,3 +261,4 @@ Scoring rules:
 - Where the product has modes, tiers or editions, score per mode. A moat held only by the paid tier is not held by the product most users start in.
 - Three or four of the ten often route through one external dependency (a legal answer, a first signed partner, a certification). Name that single point and which moats hang on it.
 - A moat that rests on a feature is re-scored to the moat the feature actually serves, or struck.
+- **The buyer's eye is different from the founder's.** Acquirers in diligence (Vollset, SFTROU 836) price five things: hardware–software coupling, two-sided network effects, a communication graph that accumulates inside the product, proprietary data with a closed feedback loop ("the data has to flow in but not flow out"), and operational embed with switching costs. Four map onto moats 6, 2, 7 and 6; the fifth is the switching cost this frame refuses to count as a defence. The report's §10 says in one sentence which of the five a buyer would see, so the owner is not surprised when a buyer prices something the founder's frame told them not to rely on. Some private-equity buyers will not look at a company with none of the five.

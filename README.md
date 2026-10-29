@@ -94,6 +94,10 @@ The two cases under `evals/` follow the Claude Code skill-eval layout (`prompt.m
 
 Issues and pull requests are welcome. Good contributions: evidence patterns for a moat in a stack the sweep or probe does not yet see; a new dead-moat phrase with an example; a public-surface source for a moat (a certificate registry, a marketplace API); an eval case for a product type the two shipped cases do not cover. Keep every change product-neutral and keep the moat definitions attributed. The report template's section numbers are an interface; add sections at the end rather than renumbering.
 
+## Related work
+
+[zackgilbert/moat](https://github.com/zackgilbert/moat) is an earlier, independent skill on the same framework with a 0-to-10 scorecard, the worker ladder and a build list. This skill differs in method (verdicts with evidence, a tracked score with ceiling and bands, the dead-moat sweep, fortify and establish rows, prior re-reads, public-site targets). Both apply Walling's and Vollset's frame; see `CREDITS.md`.
+
 ## Licence
 
 MIT, copyright 2026 Don Peters and Intwentyfour Holdings Pty Ltd. See `LICENSE`. The frame is Walling's and Helmer's; see `CREDITS.md`.
