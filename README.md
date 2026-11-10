@@ -50,7 +50,7 @@ No score means uncopyable. Software is always copyable, and the frame starts by 
 Requires [Claude Code](https://claude.com/claude-code), `bash`, `python3`, and `curl` for website targets. `git` is optional (the sweep is faster and quieter in a git repo).
 
 ```bash
-git clone https://github.com/in24dev/moat-assessment ~/.claude/skills/moat-assessment
+git clone https://github.com/in24-group/moat-assessment ~/.claude/skills/moat-assessment
 ```
 
 Then add two lines to `~/.claude/CLAUDE.md` so the short trigger works:
